@@ -1,30 +1,21 @@
 {
-  "generated_at": "2026-12-06T21:02:38.411812+00:00",
-  "latest_level_cm": 39.0,
-  "latest_q_m3s": 2.32,
+  "generated_at": "2026-12-07T12:36:49.149471+00:00",
+  "latest_level_cm": 36.0,
+  "latest_q_m3s": 1.81,
   "tendenz_cm_per_h": 0.0,
   "hvz_stale": false,
-  "hvz_last_ts": "2026-12-06T21:50:00+01:00",
+  "hvz_last_ts": "2026-12-07T13:25:00+01:00",
   "hmo_stufe_1_cm": 220,
   "regen_24h_mean_mm": 0.0,
   "regen_24h_max_mm": 0.0,
   "weather_stale": false,
   "days": [
     {
-      "day": "2026-12-06",
-      "stufe": "rot_wenig",
-      "emoji": "🚫",
-      "begruendung": "Pegel 39 cm unter Minimum 40 cm",
-      "level_cm": 39.0,
-      "regen_24h_mm": 0.0,
-      "confidence": 1.0
-    },
-    {
       "day": "2026-12-07",
       "stufe": "rot_wenig",
       "emoji": "🚫",
-      "begruendung": "Pegel 39 cm unter Minimum 40 cm",
-      "level_cm": 39.0,
+      "begruendung": "Pegel 36 cm unter Minimum 40 cm",
+      "level_cm": 36.0,
       "regen_24h_mm": 0.0,
       "confidence": 1.0
     },
@@ -32,53 +23,62 @@
       "day": "2026-12-08",
       "stufe": "rot_wenig",
       "emoji": "🚫",
-      "begruendung": "Pegel 39 cm unter Minimum 40 cm",
-      "level_cm": 39.0,
-      "regen_24h_mm": 1.62,
-      "confidence": 0.8
+      "begruendung": "Pegel 36 cm unter Minimum 40 cm",
+      "level_cm": 36.0,
+      "regen_24h_mm": 1.33,
+      "confidence": 1.0
     },
     {
       "day": "2026-12-09",
       "stufe": "rot_wenig",
       "emoji": "🚫",
-      "begruendung": "Pegel 39 cm unter Minimum 40 cm",
-      "level_cm": 39.0,
-      "regen_24h_mm": 13.64,
-      "confidence": 0.6
+      "begruendung": "Pegel 36 cm unter Minimum 40 cm",
+      "level_cm": 36.0,
+      "regen_24h_mm": 10.290000000000001,
+      "confidence": 0.8
     },
     {
       "day": "2026-12-10",
-      "stufe": "ungewiss",
-      "emoji": "·",
-      "begruendung": "Prognose zu unsicher",
-      "level_cm": 39.0,
-      "regen_24h_mm": 15.45,
-      "confidence": 0.3999999999999999
+      "stufe": "rot_wenig",
+      "emoji": "🚫",
+      "begruendung": "Pegel 36 cm unter Minimum 40 cm",
+      "level_cm": 36.0,
+      "regen_24h_mm": 10.43,
+      "confidence": 0.6
     },
     {
       "day": "2026-12-11",
       "stufe": "ungewiss",
       "emoji": "·",
       "begruendung": "Prognose zu unsicher",
-      "level_cm": 39.0,
-      "regen_24h_mm": 7.49,
-      "confidence": 0.19999999999999996
+      "level_cm": 36.0,
+      "regen_24h_mm": 2.95,
+      "confidence": 0.3999999999999999
     },
     {
       "day": "2026-12-12",
       "stufe": "ungewiss",
       "emoji": "·",
       "begruendung": "Prognose zu unsicher",
-      "level_cm": 39.0,
-      "regen_24h_mm": 0.0,
-      "confidence": 0.0
+      "level_cm": 36.0,
+      "regen_24h_mm": 0.25,
+      "confidence": 0.19999999999999996
     },
     {
       "day": "2026-12-13",
       "stufe": "ungewiss",
       "emoji": "·",
       "begruendung": "Prognose zu unsicher",
-      "level_cm": 39.0,
+      "level_cm": 36.0,
+      "regen_24h_mm": 3.33,
+      "confidence": 0.0
+    },
+    {
+      "day": "2026-12-14",
+      "stufe": "ungewiss",
+      "emoji": "·",
+      "begruendung": "Prognose zu unsicher",
+      "level_cm": 36.0,
       "regen_24h_mm": 0,
       "confidence": 0.0
     }
