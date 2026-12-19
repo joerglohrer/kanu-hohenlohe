@@ -1,84 +1,84 @@
 {
-  "generated_at": "2026-12-18T22:34:51.494200+00:00",
-  "latest_level_cm": 51.0,
-  "latest_q_m3s": 5.34,
+  "generated_at": "2026-12-19T08:52:14.226143+00:00",
+  "latest_level_cm": 50.0,
+  "latest_q_m3s": 5.17,
   "tendenz_cm_per_h": 0.0,
   "hvz_stale": false,
-  "hvz_last_ts": "2026-12-18T23:25:00+01:00",
+  "hvz_last_ts": "2026-12-19T09:45:00+01:00",
   "hmo_stufe_1_cm": 220,
-  "regen_24h_mean_mm": 0.0,
-  "regen_24h_max_mm": 0.0,
+  "regen_24h_mean_mm": 0.17,
+  "regen_24h_max_mm": 2.3,
   "weather_stale": false,
   "days": [
-    {
-      "day": "2026-12-18",
-      "stufe": "gelb",
-      "emoji": "😐",
-      "begruendung": "Pegel 51 cm — Ausleitungen umtragen",
-      "level_cm": 51.0,
-      "regen_24h_mm": 0.0,
-      "confidence": 1.0
-    },
     {
       "day": "2026-12-19",
       "stufe": "gelb",
       "emoji": "😐",
-      "begruendung": "Pegel 51 cm — Ausleitungen umtragen",
-      "level_cm": 51.0,
-      "regen_24h_mm": 3.71,
+      "begruendung": "Pegel 50 cm — Ausleitungen umtragen",
+      "level_cm": 50.0,
+      "regen_24h_mm": 4.11,
       "confidence": 1.0
     },
     {
       "day": "2026-12-20",
       "stufe": "gelb",
       "emoji": "😐",
-      "begruendung": "Pegel 51 cm — Ausleitungen umtragen",
-      "level_cm": 51.0,
-      "regen_24h_mm": 0.35,
-      "confidence": 0.8
+      "begruendung": "Pegel 50 cm — Ausleitungen umtragen",
+      "level_cm": 50.0,
+      "regen_24h_mm": 1.97,
+      "confidence": 1.0
     },
     {
       "day": "2026-12-21",
       "stufe": "gelb",
       "emoji": "😐",
-      "begruendung": "Pegel 51 cm — Ausleitungen umtragen",
-      "level_cm": 51.0,
-      "regen_24h_mm": 0.91,
-      "confidence": 0.6
+      "begruendung": "Pegel 50 cm — Ausleitungen umtragen",
+      "level_cm": 50.0,
+      "regen_24h_mm": 0.35,
+      "confidence": 0.8
     },
     {
       "day": "2026-12-22",
-      "stufe": "ungewiss",
-      "emoji": "·",
-      "begruendung": "Prognose zu unsicher",
-      "level_cm": 51.0,
-      "regen_24h_mm": 0.0,
-      "confidence": 0.3999999999999999
+      "stufe": "gelb",
+      "emoji": "😐",
+      "begruendung": "Pegel 50 cm — Ausleitungen umtragen",
+      "level_cm": 50.0,
+      "regen_24h_mm": 0.28,
+      "confidence": 0.6
     },
     {
       "day": "2026-12-23",
       "stufe": "ungewiss",
       "emoji": "·",
       "begruendung": "Prognose zu unsicher",
-      "level_cm": 51.0,
-      "regen_24h_mm": 0.0,
-      "confidence": 0.19999999999999996
+      "level_cm": 50.0,
+      "regen_24h_mm": 0.24,
+      "confidence": 0.3999999999999999
     },
     {
       "day": "2026-12-24",
       "stufe": "ungewiss",
       "emoji": "·",
       "begruendung": "Prognose zu unsicher",
-      "level_cm": 51.0,
+      "level_cm": 50.0,
       "regen_24h_mm": 0.0,
-      "confidence": 0.0
+      "confidence": 0.19999999999999996
     },
     {
       "day": "2026-12-25",
       "stufe": "ungewiss",
       "emoji": "·",
       "begruendung": "Prognose zu unsicher",
-      "level_cm": 51.0,
+      "level_cm": 50.0,
+      "regen_24h_mm": 0.0,
+      "confidence": 0.0
+    },
+    {
+      "day": "2026-12-26",
+      "stufe": "ungewiss",
+      "emoji": "·",
+      "begruendung": "Prognose zu unsicher",
+      "level_cm": 50.0,
       "regen_24h_mm": 0,
       "confidence": 0.0
     }
