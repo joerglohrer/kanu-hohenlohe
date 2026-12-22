@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T10:57:18.586249+00:00",
-  "latest_level_cm": 51.0,
-  "latest_q_m3s": 5.27,
+  "generated_at": "2026-12-22T18:42:26.504901+00:00",
+  "latest_level_cm": 50.0,
+  "latest_q_m3s": 4.99,
   "tendenz_cm_per_h": 0.0,
   "hvz_stale": false,
-  "hvz_last_ts": "2026-12-22T11:50:00+01:00",
+  "hvz_last_ts": "2026-12-22T19:35:00+01:00",
   "hmo_stufe_1_cm": 220,
   "regen_24h_mean_mm": 0.0,
   "regen_24h_max_mm": 0.0,
@@ -14,8 +14,8 @@
       "day": "2026-12-22",
       "stufe": "gelb",
       "emoji": "😐",
-      "begruendung": "Pegel 51 cm — Ausleitungen umtragen",
-      "level_cm": 51.0,
+      "begruendung": "Pegel 50 cm — Ausleitungen umtragen",
+      "level_cm": 50.0,
       "regen_24h_mm": 0.0,
       "confidence": 1.0
     },
@@ -23,27 +23,27 @@
       "day": "2026-12-23",
       "stufe": "gelb",
       "emoji": "😐",
-      "begruendung": "Pegel 51 cm — Ausleitungen umtragen",
-      "level_cm": 51.0,
-      "regen_24h_mm": 2.09,
+      "begruendung": "Pegel 50 cm — Ausleitungen umtragen",
+      "level_cm": 50.0,
+      "regen_24h_mm": 0.45,
       "confidence": 1.0
     },
     {
       "day": "2026-12-24",
       "stufe": "gelb",
       "emoji": "😐",
-      "begruendung": "Pegel 51 cm — Ausleitungen umtragen",
-      "level_cm": 51.0,
-      "regen_24h_mm": 14.75,
+      "begruendung": "Pegel 50 cm — Ausleitungen umtragen",
+      "level_cm": 50.0,
+      "regen_24h_mm": 12.459999999999999,
       "confidence": 0.8
     },
     {
       "day": "2026-12-25",
       "stufe": "gelb",
       "emoji": "😐",
-      "begruendung": "Pegel 51 cm — Ausleitungen umtragen",
-      "level_cm": 51.0,
-      "regen_24h_mm": 2.48,
+      "begruendung": "Pegel 50 cm — Ausleitungen umtragen",
+      "level_cm": 50.0,
+      "regen_24h_mm": 10.12,
       "confidence": 0.6
     },
     {
@@ -51,7 +51,7 @@
       "stufe": "ungewiss",
       "emoji": "·",
       "begruendung": "Prognose zu unsicher",
-      "level_cm": 51.0,
+      "level_cm": 50.0,
       "regen_24h_mm": 0.0,
       "confidence": 0.3999999999999999
     },
@@ -60,8 +60,8 @@
       "stufe": "ungewiss",
       "emoji": "·",
       "begruendung": "Prognose zu unsicher",
-      "level_cm": 51.0,
-      "regen_24h_mm": 0.62,
+      "level_cm": 50.0,
+      "regen_24h_mm": 1.65,
       "confidence": 0.19999999999999996
     },
     {
@@ -69,8 +69,8 @@
       "stufe": "ungewiss",
       "emoji": "·",
       "begruendung": "Prognose zu unsicher",
-      "level_cm": 51.0,
-      "regen_24h_mm": 0.28,
+      "level_cm": 50.0,
+      "regen_24h_mm": 0.0,
       "confidence": 0.0
     },
     {
@@ -78,7 +78,7 @@
       "stufe": "ungewiss",
       "emoji": "·",
       "begruendung": "Prognose zu unsicher",
-      "level_cm": 51.0,
+      "level_cm": 50.0,
       "regen_24h_mm": 0,
       "confidence": 0.0
     }
