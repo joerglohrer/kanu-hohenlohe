@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T09:30:33.237258+00:00",
+  "generated_at": "2026-12-23T11:06:07.676234+00:00",
   "latest_level_cm": 49.0,
   "latest_q_m3s": 4.54,
   "tendenz_cm_per_h": 0.0,
   "hvz_stale": false,
-  "hvz_last_ts": "2026-12-23T10:20:00+01:00",
+  "hvz_last_ts": "2026-12-23T12:00:00+01:00",
   "hmo_stufe_1_cm": 220,
   "regen_24h_mean_mm": 0.01,
-  "regen_24h_max_mm": 0.4,
+  "regen_24h_max_mm": 0.2,
   "weather_stale": false,
   "days": [
     {
@@ -16,7 +16,7 @@
       "emoji": "😐",
       "begruendung": "Pegel 49 cm — Ausleitungen umtragen",
       "level_cm": 49.0,
-      "regen_24h_mm": 0.27999999999999997,
+      "regen_24h_mm": 0.19,
       "confidence": 1.0
     },
     {
@@ -25,7 +25,7 @@
       "emoji": "😐",
       "begruendung": "Pegel 49 cm — Ausleitungen umtragen",
       "level_cm": 49.0,
-      "regen_24h_mm": 18.44,
+      "regen_24h_mm": 12.08,
       "confidence": 1.0
     },
     {
@@ -34,7 +34,7 @@
       "emoji": "😐",
       "begruendung": "Pegel 49 cm — Ausleitungen umtragen",
       "level_cm": 49.0,
-      "regen_24h_mm": 10.78,
+      "regen_24h_mm": 13.85,
       "confidence": 0.8
     },
     {
@@ -43,7 +43,7 @@
       "emoji": "😐",
       "begruendung": "Pegel 49 cm — Ausleitungen umtragen",
       "level_cm": 49.0,
-      "regen_24h_mm": 0.0,
+      "regen_24h_mm": 0.03,
       "confidence": 0.6
     },
     {
@@ -52,7 +52,7 @@
       "emoji": "·",
       "begruendung": "Prognose zu unsicher",
       "level_cm": 49.0,
-      "regen_24h_mm": 2.04,
+      "regen_24h_mm": 0.45,
       "confidence": 0.3999999999999999
     },
     {
@@ -61,7 +61,7 @@
       "emoji": "·",
       "begruendung": "Prognose zu unsicher",
       "level_cm": 49.0,
-      "regen_24h_mm": 2.31,
+      "regen_24h_mm": 2.25,
       "confidence": 0.19999999999999996
     },
     {
